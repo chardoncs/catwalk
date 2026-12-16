@@ -81,6 +81,9 @@ logoSlug id =
         "qiniucloud" ->
             "qiniu"
 
+        "ollama-cloud" ->
+            "ollama"
+
         "opencode-zen" ->
             "opencode"
 

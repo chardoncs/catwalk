@@ -97,6 +97,7 @@ tasks:
       - task: gen:ionet
       - task: gen:nebius
       - task: gen:neuralwatt
+      - task: gen:ollama-cloud
       - task: gen:opencode-go
       - task: gen:opencode-zen
       - task: gen:openrouter
@@ -169,6 +170,11 @@ tasks:
     desc: Generate Neuralwatt provider configurations
     cmds:
       - go run cmd/neuralwatt/main.go
+
+  gen:ollama-cloud:
+    desc: Generate Ollama Cloud provider configurations
+    cmds:
+      - go run cmd/ollama-cloud/main.go
 
   gen:opencode-go:
     desc: Generate OpenCode Go provider configurations

@@ -14,6 +14,8 @@ const (
 	TypeResponses Type = "responses"
 	// TypeMessages is the Anthropic Messages endpoint (POST /messages).
 	TypeMessages Type = "messages"
+	// TypeOllama is the Ollama Cloud endpoint, which is OpenAI-compatible.
+	TypeOllama Type = "ollama"
 )
 
 // RequestEncoding represents the encoding applied to request bodies sent to
@@ -69,6 +71,7 @@ const (
 	InferenceProviderAvian            InferenceProvider = "avian"
 	InferenceProviderNebius           InferenceProvider = "nebius"
 	InferenceProviderNeuralwatt       InferenceProvider = "neuralwatt"
+	InferenceProviderOllamaCloud      InferenceProvider = "ollama-cloud"
 	InferenceProviderOpenCodeZen      InferenceProvider = "opencode-zen"
 	InferenceProviderOpenCodeGo       InferenceProvider = "opencode-go"
 	InferenceProviderAlibabaSingapore InferenceProvider = "alibaba-singapore"
@@ -250,6 +253,7 @@ func KnownProviders() []InferenceProvider {
 		InferenceProviderAvian,
 		InferenceProviderNebius,
 		InferenceProviderNeuralwatt,
+		InferenceProviderOllamaCloud,
 		InferenceProviderOpenCodeZen,
 		InferenceProviderOpenCodeGo,
 		InferenceProviderAlibabaSingapore,
@@ -272,6 +276,7 @@ func KnownProviderTypes() []Type {
 		TypeCompletions,
 		TypeResponses,
 		TypeMessages,
+		TypeOllama,
 	}
 }
 
