@@ -4,12 +4,21 @@
   "api_key": "$VENICE_API_KEY",
   "api_endpoint": "https://api.venice.ai/api/v1",
   "type": "completions",
-  "default_large_model_id": "claude-fable-5",
+  "default_large_model_id": "claude-fable-5-2",
   "default_small_model_id": "qwen-4-35b-a3b",
   "models": [
     {
       "id": "abliteration-abliterated-model-large-flash",
       "name": "Abliterated Large Flash",
+      "pricing": { "input": 1.25, "output": 2.5 },
+      "context_window": 1000000,
+      "default_max_tokens": 131072,
+      "reasoning": { "thinking": "toggleable" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "abliteration-abliterated-model-large-flash-v2",
+      "name": "Abliterated Large Flash v2",
       "pricing": { "input": 1.25, "output": 2.5 },
       "context_window": 1000000,
       "default_max_tokens": 131072,
@@ -67,15 +76,7 @@
       "pricing": { "input": 1, "output": 3 },
       "context_window": 1048568,
       "default_max_tokens": 131072,
-      "reasoning": {
-        "thinking": "toggleable",
-        "effort_levels": [
-          { "value": "low", "display": "Low" },
-          { "value": "medium", "display": "Medium" },
-          { "value": "high", "display": "High" }
-        ],
-        "default_effort_level": "medium"
-      },
+      "reasoning": { "thinking": "toggleable" },
       "capabilities": { "vision": false, "audio": false }
     },
     {
@@ -1755,7 +1756,7 @@
     {
       "id": "obliteratus-kimi-k3-1-pro",
       "name": "Obliteratus Kimi K3.1 Pro",
-      "pricing": { "input": 1, "output": 5 },
+      "pricing": { "input": 2, "output": 10 },
       "context_window": 1000000,
       "default_max_tokens": 131072,
       "reasoning": {
